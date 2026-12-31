@@ -150,6 +150,7 @@ namespace Content.Client.Entry
         {
             base.PostInit();
 
+            Logger.Debug("Hello, World!");
             _stylesheetManager.Initialize();
 
             // Setup key contexts
